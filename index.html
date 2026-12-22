@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#101B38">
+<title>Os Sussurros Sob a Cidade: mapa</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2 30 16 16 30 2 16z' fill='%23B79BFF'/><path d='M16 9 23 16 16 23 9 16z' fill='%23101B38'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="visor" tabindex="0" aria-label="Mapa. Arraste para mover, use as setas do teclado e as teclas mais e menos para o zoom.">
+  <div id="palco">
+    <img id="imagem" alt="" draggable="false">
+    <div id="nevoa" aria-hidden="true"><i></i></div>
+  </div>
+  <div id="pinos"></div>
+</main>
+
+<header>
+  <h1>Os Sussurros Sob a Cidade</h1>
+  <button id="voltar" hidden>Voltar ao continente</button>
+</header>
+
+<nav aria-label="Ferramentas">
+  <div id="busca">
+    <input id="campo" type="search" placeholder="Buscar lugar ou pessoa" aria-label="Buscar lugar ou pessoa" autocomplete="off">
+    <ul id="resultados" hidden></ul>
+  </div>
+  <button id="abrir-diario">Diário</button>
+</nav>
+
+<div id="zoom" role="group" aria-label="Zoom">
+  <button id="mais" aria-label="Aproximar">+</button>
+  <button id="menos" aria-label="Afastar">−</button>
+  <button id="centro" aria-label="Centralizar o mapa" title="Centralizar"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2v6M12 16v6M2 12h6M16 12h6" stroke="currentColor" stroke-width="2"/><path d="M12 9l3 3-3 3-3-3z" fill="currentColor"/></svg></button>
+</div>
+
+<aside id="painel" hidden aria-labelledby="painel-titulo">
+  <button id="fechar" aria-label="Fechar painel">×</button>
+  <div id="conteudo"></div>
+</aside>
+
+<noscript>Este mapa precisa de JavaScript para funcionar.</noscript>
+<script src="dados/lugares.js"></script>
+<script src="dados/sessoes.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
