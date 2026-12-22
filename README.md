@@ -7,15 +7,15 @@ Site do mapa da campanha, feito para os jogadores.
 1. Entre em github.com, clique em **+** e em **New repository**.
 2. Dê um nome (por exemplo, `mapa-rpg`), deixe em **Public** e clique em **Create repository**.
 3. Na página que abrir, clique em **uploading an existing file**.
-4. Arraste para lá **o que está dentro** desta pasta (`index.html`, `style.css`, `script.js`, `README.md` e as pastas `dados`, `fontes` e `imagens`). O `index.html` precisa ficar na raiz do repositório.
+4. Abra esta pasta no computador, selecione todos os arquivos (Ctrl+A) e arraste para lá. Todos ficam soltos, sem pastas.
 5. Clique em **Commit changes**.
 6. Vá em **Settings** e depois em **Pages**. Em **Branch**, escolha `main` e `/ (root)`, e clique em **Save**.
 7. Espere alguns minutos. O endereço aparece nessa mesma página: `https://SEU-USUARIO.github.io/mapa-rpg/`.
 
 ## Atualizar
 
-- Lugares, pessoas e rumores: `dados/lugares.js`
-- Diário: `dados/sessoes.js`
+- Lugares, pessoas e rumores: `lugares.js`
+- Diário: `sessoes.js`
 
 No GitHub, abra o arquivo, clique no lápis, edite e clique em **Commit changes**.
 

@@ -5,7 +5,7 @@
   const { MAPAS, LUGARES, RUMORES, SESSOES } = window;
   if (!MAPAS || !LUGARES || !SESSOES) {
     painel.hidden = false;
-    conteudo.textContent = "Os dados do mapa não carregaram. Confira se os arquivos da pasta dados estão no lugar e se não falta vírgula ou aspas neles.";
+    conteudo.textContent = "Os dados do mapa não carregaram. Confira se lugares.js e sessoes.js estão junto do index.html e se não falta vírgula ou aspas neles.";
     return;
   }
   const lugar = id => LUGARES.find(l => l.id === id);

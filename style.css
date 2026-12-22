@@ -1,6 +1,6 @@
-@font-face{font-family:"Grenze Gotisch";src:url(fontes/grenze-gotisch-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Alegreya Sans";src:url(fontes/alegreya-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Alegreya Sans";src:url(fontes/alegreya-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Grenze Gotisch";src:url(grenze-gotisch-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(alegreya-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(alegreya-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{--abismo:#101B38;--noite:#1B2850;--latao:#D9BC74;--runa:#B79BFF;--luz:#EEF0FB;--bruma:#B9C1E2;
 --titulo:"Grenze Gotisch",Georgia,serif;--texto:"Alegreya Sans",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
@@ -16,7 +16,7 @@ button{cursor:pointer}
 #palco{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
 #imagem{display:block;width:100%;height:100%}
 #nevoa{position:absolute;inset:0;overflow:hidden;opacity:.5;pointer-events:none;-webkit-mask-size:100% 100%;mask-size:100% 100%}
-#nevoa i{position:absolute;inset:-600px;background:url(imagens/nuvem.webp) 0 0/600px;animation:deriva 90s linear infinite}
+#nevoa i{position:absolute;inset:-600px;background:url(nuvem.webp) 0 0/600px;animation:deriva 90s linear infinite}
 @keyframes deriva{to{transform:translate(600px,600px)}}
 
 #pinos{position:absolute;left:0;top:0}
